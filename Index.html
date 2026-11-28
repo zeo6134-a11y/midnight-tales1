@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Midnight Tales — Hindi Horror Shorts</title>
+<meta name="description" content="The Midnight Tales: original Hindi horror Shorts and Reels, hand-animated 2D cartoon stories told in 60 seconds. Plus Whisper Of History.">
+<meta property="og:title" content="The Midnight Tales — Hindi Horror Shorts">
+<meta property="og:description" content="Original Hindi horror stories in 60 seconds. You vote what happens next.">
+<meta name="theme-color" content="#0b1020">
+<style>
+  :root{--bg:#0b1020;--bg2:#111831;--card:#151d3a;--ink:#e9ecf5;--dim:#9aa3bf;--red:#e5383b;--yellow:#ffd23f;--line:#26305a}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  header{min-height:92vh;display:flex;align-items:center;position:relative;background:radial-gradient(ellipse at 50% 120%,#1b2550 0%,var(--bg) 60%)}
+  header::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 45%,rgba(0,0,0,.75));pointer-events:none}
+  .moon{position:absolute;top:9%;right:11%;width:110px;height:110px;border-radius:50%;background:#f3eccc;box-shadow:0 0 60px 18px rgba(243,236,204,.18);animation:flick 7s infinite}
+  @keyframes flick{0%,92%,100%{opacity:1}93%{opacity:.4}95%{opacity:1}96%{opacity:.6}}
+  .hero{position:relative;z-index:2}
+  .badge{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin-bottom:18px}
+  .badge i{width:10px;height:10px;border-radius:50%;background:var(--red);box-shadow:0 0 10px var(--red);animation:pulse 1.6s infinite}
+  @keyframes pulse{50%{opacity:.3}}
+  h1{font-size:clamp(2.6rem,8vw,5.4rem);line-height:1.02;font-weight:900;letter-spacing:-.02em}
+  h1 span{color:var(--red)}
+  .tag{font-size:clamp(1.05rem,2.6vw,1.35rem);color:var(--dim);margin:18px 0 30px;max-width:560px}
+  .tag b{color:var(--yellow);font-weight:700}
+  .btns{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--ink);transition:.2s}
+  .btn.p{background:var(--red);border-color:var(--red);color:#fff}
+  .btn:hover{transform:translateY(-2px)}
+  section{padding:80px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:8px}
+  .sub{color:var(--dim);margin-bottom:36px}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+  .step{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:22px}
+  .step .n{font-size:2rem;font-weight:900;color:var(--red)}
+  .step h3{margin:4px 0 6px}
+  .step p{color:var(--dim);font-size:.95rem}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+  .card{background:var(--card);border:3px solid #05070f;border-radius:18px;overflow:hidden;transition:.25s;box-shadow:0 6px 0 #05070f}
+  .card:hover{transform:translateY(-4px) rotate(-.4deg)}
+  .art{height:150px;position:relative;display:flex;align-items:center;justify-content:center;font-size:3rem}
+  .art::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 35%,rgba(0,0,0,.6))}
+  .body{padding:18px}
+  .status{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-bottom:8px}
+  .s-live{background:var(--red);color:#fff}
+  .s-done{background:var(--yellow);color:#111}
+  .s-new{background:#2d3a75;color:var(--ink)}
+  .card h3{font-size:1.25rem;line-height:1.2}
+  .card .en{color:var(--dim);font-size:.85rem;margin-bottom:8px}
+  .card p{font-size:.95rem;color:#c8cde0}
+  .ch{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+  .chc{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:26px}
+  .chc h3{font-size:1.4rem;margin-bottom:4px}
+  .chc p{color:var(--dim);margin-bottom:16px}
+  .links{display:flex;flex-wrap:wrap;gap:10px}
+  .links a{font-size:.9rem;padding:8px 14px;border-radius:999px;background:#0b1020;border:1px solid var(--line);text-decoration:none}
+  .links a:hover{border-color:var(--red)}
+  .soon{font-size:.9rem;color:var(--dim);font-style:italic}
+  footer{padding:40px 0;color:var(--dim);font-size:.85rem;text-align:center;border-top:1px solid var(--line)}
+  footer b{color:var(--red)}
+</style>
+</head>
+<body>
+<header>
+  <div class="moon" aria-hidden="true"></div>
+  <div class="wrap hero">
+    <div class="badge"><i></i> New part every week</div>
+    <h1>The Midnight<br><span>Tales</span></h1>
+    
